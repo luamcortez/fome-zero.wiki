@@ -1,4 +1,4 @@
-**Wiki - Fome Zero**
+# Wiki - Fome Zero
 
 *Fome Zero* é um sistema gerencial voltado para o ramo alimentício. O sistema visa solucionar e melhorar  problemas encontrado na seção de atendimento ao consumidor, gerência de estoque, comunicação entre o salão e a cozinha.
 
