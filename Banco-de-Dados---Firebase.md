@@ -1,3 +1,3 @@
 Firebase
 
-[Firebase] (https://firebase.google.com/)
+[Firebase](https://firebase.google.com/)
