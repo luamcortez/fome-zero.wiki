@@ -7,8 +7,11 @@
 **Linguagens escolhidas:**
 - HTML, CSS e Javascript
 - PHP
+- Cordova (Framework para Apps)
 
 **Banco de Dados:**
 - Firebase (online)
+- MySql
+- WorkBench
 
 [Quadro do Trello](https://trello.com/b/91bckrh5/fomezero)
