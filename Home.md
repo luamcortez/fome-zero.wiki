@@ -1,6 +1,6 @@
 # Bem-vindo à Wiki do projeto Fome Zero!
 
-![](https://github.com/luamcortez/fome-zero/blob/master/Banner.png?raw=true)
+![](https://github.com/luamcortez/fome-zero/blob/master/BannerWiki.jpg)
 
 O *Fome Zero* é um sistema gerencial voltado para o ramo alimentício. O sistema visa solucionar e melhorar problemas encontrados na seção de atendimento ao consumidor, gerência de estoque, comunicação entre o salão e a cozinha.
 
