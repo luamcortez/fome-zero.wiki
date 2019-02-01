@@ -1,3 +1,3 @@
-![](https://github.com/luamcortez/fome-zero/blob/master/Logo.png)
+![](https://github.com/luamcortez/fome-zero/blob/master/Logo%20Correta.png)
 
 * [Home](fome-zero/wiki)
