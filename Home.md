@@ -1,6 +1,18 @@
-# Wiki - Fome Zero
+# Bem-vindo à Wiki do projeto Fome Zero!
 
-*Fome Zero* é um sistema gerencial voltado para o ramo alimentício. O sistema visa solucionar e melhorar  problemas encontrado na seção de atendimento ao consumidor, gerência de estoque, comunicação entre o salão e a cozinha.
+![](https://github.com/luamcortez/fome-zero/blob/master/Banner.png?raw=true)
+
+O *Fome Zero* é um sistema gerencial voltado para o ramo alimentício. O sistema visa solucionar e melhorar problemas encontrados na seção de atendimento ao consumidor, gerência de estoque, comunicação entre o salão e a cozinha.
+
+Esse sistema é desenvolvido por graduandos da Universidade Federal de Mato Grosso, do curso de Bacharelado em Ciência da Computação, durante a disciplina de Análise e Projeto de Sistemas II (2018/2) do curso, ministrada pelo professor Thiago Meirelles Ventura. O projeto é a consolidação de ideias de uma equipe da disciplina de Análise e Projeto de Sistemas I do semestre anterior (2018/1).
+
+# Equipe
+|               Nome               	|                         GitHub                         	|
+|:---------------------------------------------|:----------------------------------------------------------------------	|
+| Luam Cortez Barbosa              	| [@luamcortez](https://github.com/luamcortez)           	|
+| Alexandre Lucas de Oliveira Lima 	| [@xandelucas](https://github.com/xandelucas)           	|
+| Lucas Vinicius Giraldelli Santos 	| [@LucasGiraldelli](https://github.com/LucasGiraldelli) 	|
+| Willian Trevisan                 	| [@willtrev](https://github.com/willtrev)               	|
 
 **Plataforma Web**
 
